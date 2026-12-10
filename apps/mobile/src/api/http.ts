@@ -15,7 +15,7 @@ export function isNativeCapacitor(): boolean {
 export function defaultApiOrigin(): string {
   const envOrigin = (import.meta as unknown as { env?: Record<string, string> }).env?.VITE_API_ORIGIN;
   if (envOrigin) return envOrigin.trim().replace(/\/+$/, '');
-  return 'https://m2s-app-production.up.railway.app';
+  return 'https://survey.miles2smile.org';
 }
 
 let cachedOrigin: string | null = null;

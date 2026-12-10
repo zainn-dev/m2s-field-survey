@@ -23,7 +23,7 @@ export const LOCAL_APP_VERSION: AppVersionPayload = {
   versionCode: 2,
   buildDate: '2026-11-13',
   buildTime: 1794584400000,
-  apkUrl: 'https://m2s-app-production.up.railway.app/m2s-field-survey.apk',
+  apkUrl: 'https://survey.miles2smile.org/m2s-field-survey.apk',
   apkSize: '7.4 MB',
   title: 'M2S Field Survey v1.1.0',
   releaseNotes: 'B2 single-select document verification, removed cluster target restrictions, and in-app update support.',
@@ -42,8 +42,8 @@ export async function fetchServerAppVersion(apiOrigin: string = ''): Promise<App
   }
 
   // Fallback direct production URLs
-  candidateUrls.push('https://m2s-app-production.up.railway.app/api/v1/health/app/version');
-  candidateUrls.push('https://m2s-app-production.up.railway.app/app-version.json');
+  candidateUrls.push('https://survey.miles2smile.org/api/v1/health/app/version');
+  candidateUrls.push('https://survey.miles2smile.org/app-version.json');
   candidateUrls.push('/app-version.json');
 
   const seen = new Set<string>();
@@ -91,7 +91,7 @@ export function isUpdateAvailable(
 export function triggerApkDownload(apkUrl: string): void {
   const fullUrl = apkUrl.startsWith('http://') || apkUrl.startsWith('https://')
     ? apkUrl
-    : `https://m2s-app-production.up.railway.app${apkUrl.startsWith('/') ? '' : '/'}${apkUrl}`;
+    : `https://survey.miles2smile.org${apkUrl.startsWith('/') ? '' : '/'}${apkUrl}`;
 
   // 1. Try Capacitor system browser intent
   try {
