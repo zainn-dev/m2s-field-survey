@@ -12,6 +12,7 @@ keystore.properties
 *.keystore
 *.jks
 *.apk
+!apps/web/public/m2s-field-survey.apk
 *.aab
 apps/mobile/android/.gradle
 apps/mobile/android/build

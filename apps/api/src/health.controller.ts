@@ -29,14 +29,14 @@ export class HealthController {
   @Get('app/version')
   getAppVersion() {
     return {
-      version: '1.1.0',
-      versionCode: 2,
-      buildDate: '2026-11-13',
-      buildTime: 1794584400000,
+      version: '1.2.2',
+      versionCode: 5,
+      buildDate: '2026-12-10',
+      buildTime: 1796913000000,
       apkUrl: 'https://survey.miles2smile.org/m2s-field-survey.apk',
-      apkSize: '7.4 MB',
-      title: 'M2S Field Survey v1.1.0',
-      releaseNotes: 'B2 single-select document verification, removed cluster target restrictions, and in-app update support.',
+      apkSize: '6.95 MB',
+      title: 'M2S Field Survey v1.2.2',
+      releaseNotes: 'Updated server domain to survey.miles2smile.org with in-app update and sync fixes.',
       mandatory: false,
     };
   }

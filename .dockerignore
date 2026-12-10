@@ -10,6 +10,7 @@ apps/mobile/android
 apps/mobile/dist
 android
 *.apk
+!apps/web/public/m2s-field-survey.apk
 *.aab
 backups
 dist-release

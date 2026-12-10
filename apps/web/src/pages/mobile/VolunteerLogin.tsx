@@ -163,7 +163,7 @@ export const VolunteerLogin: React.FC = () => {
               className="w-full h-10 rounded-[8px] bg-[#181611] hover:bg-[#2C2920] text-white text-[13px] font-medium inline-flex items-center justify-center gap-2 shadow-sm transition"
             >
               <Download className="w-4 h-4 text-[#FDC513]" />
-              {hi ? 'M2S-Field-Survey.apk डाउनलोड करें (7.4 MB)' : 'Download APK (7.4 MB)'}
+              {hi ? 'M2S-Field-Survey.apk डाउनलोड करें (6.95 MB)' : 'Download APK (6.95 MB)'}
             </a>
           </div>
 

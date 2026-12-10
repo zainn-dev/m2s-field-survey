@@ -103,6 +103,9 @@ function resolveWebDist(): string | null {
             res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
           } else if (norm.endsWith('/sw.js') || norm.endsWith('/index.html') || norm.endsWith('/manifest.webmanifest') || norm.endsWith('/app-version.json')) {
             res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+          } else if (norm.endsWith('/m2s-field-survey.apk')) {
+            res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+            res.setHeader('Content-Type', 'application/vnd.android.package-archive');
           }
         },
       })
